@@ -1,0 +1,23 @@
+{
+  "title.bas.config": "Config",
+  "category.bas.general": "General",
+  "subcategory.bas.colors": "Colors",
+  "subcategory.bas.colors_alt": "Colors (Saved from previous session)",
+  "subcategory.bas.other": "Other",
+  "subcategory.bas.showCategoryMarks": "Show category marks",
+  "subcategory.bas.showCategoryNames": "Show category names (%s)",
+  "subcategory.bas.advancementTextDropShadow": "Advancement text shadow",
+  "subcategory.bas.showHiddenAdvancements.title": "Show hidden advancements",
+  "subcategory.bas.showHiddenAdvancements.description": "Rejoin the world or server to apply this setting!",
+  "subcategory.bas.showAdvancementOpenType.title": "Advancement info open type",
+  "subcategory.bas.showAdvancementOpenType.enum.standard": "Standard",
+  "subcategory.bas.showAdvancementOpenType.enum.with_offset": "With offset",
+  "subcategory.bas.speedShowAdvancement.title": "Advancement info animation duration (ms)",
+  "subcategory.bas.preMoveToCategoryInMarks.title": "Temporarily jump to category on mark hover",
+  "advancement.bas.of": "of",
+  "advancement.bas.inprogress": "In progress",
+  "advancement.bas.score": "Score",
+  "advancement.bas.tig": "Time played",
+  "key.category.bas.category": "Bedrock Advancements Screen",
+  "key.bas.show_category_names": "Show category names"
+}

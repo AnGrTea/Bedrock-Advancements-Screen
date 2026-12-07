@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "angrtea.bas.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  },
+  "client": [
+    "DisplayInfoMixin",
+    "GuiMixin"
+  ]
+}

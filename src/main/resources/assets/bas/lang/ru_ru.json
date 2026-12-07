@@ -1,0 +1,21 @@
+{
+  "title.bas.config": "Конфигурация",
+  "category.bas.general": "Главная",
+  "subcategory.bas.colors": "Цвета",
+  "subcategory.bas.colors_alt": "Цвета (Сохранено из прошлой сессии)",
+  "subcategory.bas.other": "Другое",
+  "subcategory.bas.showCategoryMarks": "Показывать закладки категорий",
+  "subcategory.bas.showCategoryNames": "Показывать названия категорий (%s)",
+  "subcategory.bas.advancementTextDropShadow": "Тень в информации о достижениях",
+  "subcategory.bas.showHiddenAdvancements.title": "Показывать скрытые достижения",
+  "subcategory.bas.showHiddenAdvancements.description": "Чтобы применить эту настройку, перезайдите в мир/сервер!",
+  "subcategory.bas.showAdvancementOpenType.title": "Тип отображения полной информации о достижении",
+  "subcategory.bas.showAdvancementOpenType.enum.standard": "Стандартный",
+  "subcategory.bas.showAdvancementOpenType.enum.with_offset": "Со сдвигом",
+  "subcategory.bas.speedShowAdvancement.title": "Длительность открытия полной информации о достижени",
+  "subcategory.bas.preMoveToCategoryInMarks.title": "Временно перейти к категории, при наведении на закладке категории",
+  "advancement.bas.of": "из",
+  "advancement.bas.inprogress": "Выполняется",
+  "advancement.bas.score": "Счёт",
+  "advancement.bas.tig": "Время в игре"
+}

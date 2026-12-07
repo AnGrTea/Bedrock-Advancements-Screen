@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "bas",
+	"version": "${version}",
+	"name": "Bedrock Advancement Screen",
+	"description": "Changes the advancement screen",
+	"authors": [
+		"AnGrTea"
+	],
+	"license": "MIT",
+	"icon": "assets/bas/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+			"angrtea.bas.BedrockAdvancementScreen"
+		],
+      "modmenu": [
+        "angrtea.bas.Config"
+      ]
+	},
+	"mixins": [
+		"bas.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+        "cloth-config": "*"
+	}
+}
